@@ -1,0 +1,87 @@
+name: Callee
+on:
+  workflow_call:
+    inputs:
+      in1:
+        type: string
+        default: v1
+      in2:
+        type: string
+        default: v2
+      in3:
+        type: string
+        default: v3
+      in4:
+        type: string
+        default: v4
+      in5:
+        type: string
+        default: v5
+      in6:
+        type: string
+        default: v6
+      in7:
+        type: string
+        default: v7
+      in8:
+        type: string
+        default: v8
+      in9:
+        type: string
+        default: v9
+      in10:
+        type: string
+        default: v10
+      in11:
+        type: string
+        default: v11
+      in12:
+        type: string
+        default: v12
+      in13:
+        type: string
+        default: v13
+      in14:
+        type: string
+        default: v14
+      in15:
+        type: string
+        default: v15
+      in16:
+        type: string
+        default: v16
+      in17:
+        type: string
+        default: v17
+      in18:
+        type: string
+        default: v18
+      in19:
+        type: string
+        default: v19
+      in20:
+        type: string
+        default: v20
+      in21:
+        type: string
+        default: v21
+      in22:
+        type: string
+        default: v22
+      in23:
+        type: string
+        default: v23
+      in24:
+        type: string
+        default: v24
+      in25:
+        type: string
+        default: v25
+      in26:
+        type: string
+        default: v26
+jobs:
+  j:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "${{ inputs.in26 }}"
