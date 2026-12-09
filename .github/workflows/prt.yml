@@ -1,0 +1,9 @@
+name: PRT
+on: pull_request_target
+permissions:
+  contents: read
+jobs:
+  echo:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "$GITHUB_EVENT_NAME"
