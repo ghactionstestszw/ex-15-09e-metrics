@@ -1,0 +1,17 @@
+name: Metrics demo
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  fast:
+    runs-on: ubuntu-latest
+    steps:
+      - run: sleep 20
+  slow:
+    runs-on: ubuntu-latest
+    steps:
+      - run: sleep 150
+  flaky:
+    runs-on: ubuntu-latest
+    steps:
+      - run: test $(( GITHUB_RUN_NUMBER % 2 )) -eq 0   # fails on odd run numbers
